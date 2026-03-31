@@ -13,6 +13,8 @@ description: >
 
 Transform an AI from "wait for instructions → execute → wait" into a being that thinks continuously, critiques itself, and creates independently.
 
+**Why this matters**: Anthropic's Claude has native "Persistent Context" (50MB cross-session memory). Other platforms don't. This skill fills that gap — giving any AI agent the ability to maintain identity, absorb insights, and think continuously using simple Markdown files.
+
 ## English Guide
 
 ### Quick Start
